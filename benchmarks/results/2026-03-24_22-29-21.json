@@ -1,0 +1,42 @@
+{
+  "baseline": {
+    "text_preview": "KV cache compression is a technique used to reduce the size of key-value pairs i",
+    "elapsed_sec": 0.30219625000609085,
+    "decode_tok_per_sec": 105.89145298578335,
+    "peak_bytes": 1864010516,
+    "resident_bytes": 5275648,
+    "temp_peak_minus_resident": 1858734868
+  },
+  "quantized_baseline": {
+    "text_preview": "KV cache compression is a technique used to reduce the size of data stored in a ",
+    "elapsed_sec": 0.29631362500367686,
+    "decode_tok_per_sec": 107.99368405554392,
+    "peak_bytes": 1833603114,
+    "resident_bytes": 1483776,
+    "temp_peak_minus_resident": 1832119338
+  },
+  "polar": {
+    "text_preview": "KV cache compression is a technique used to reduce the size of the data stored i",
+    "elapsed_sec": 0.8695232500031125,
+    "decode_tok_per_sec": 36.8017761455895,
+    "peak_bytes": 1891670456,
+    "resident_bytes": 4121600,
+    "temp_peak_minus_resident": 1887548856
+  },
+  "qjl": {
+    "text_preview": "\nThe role of the cache is to provide information to the user. The role of the ca",
+    "elapsed_sec": 0.3945779160130769,
+    "decode_tok_per_sec": 81.09931828759386,
+    "peak_bytes": 1997831016,
+    "resident_bytes": 4636800,
+    "temp_peak_minus_resident": 1993194216
+  },
+  "turbo": {
+    "text_preview": "\nKV cache compression is a technique used to reduce the size of the data being t",
+    "elapsed_sec": 0.4199242909962777,
+    "decode_tok_per_sec": 76.20421272624988,
+    "peak_bytes": 1956601876,
+    "resident_bytes": 4657408,
+    "temp_peak_minus_resident": 1951944468
+  }
+}

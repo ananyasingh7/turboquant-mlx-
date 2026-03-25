@@ -1,0 +1,42 @@
+{
+  "baseline": {
+    "text_preview": "KV cache compression is a technique used to",
+    "elapsed_sec": 0.16843154100934044,
+    "decode_tok_per_sec": 47.49704213390981,
+    "peak_bytes": 1864007376,
+    "resident_bytes": 2523136,
+    "temp_peak_minus_resident": 1861484240
+  },
+  "quantized_baseline": {
+    "text_preview": "KV cache compression is a technique used to",
+    "elapsed_sec": 0.13307445900863968,
+    "decode_tok_per_sec": 60.116720064821834,
+    "peak_bytes": 1833603114,
+    "resident_bytes": 709632,
+    "temp_peak_minus_resident": 1832893482
+  },
+  "polar": {
+    "text_preview": "KV cache compression is a technique used to",
+    "elapsed_sec": 0.2946642499882728,
+    "decode_tok_per_sec": 27.14954393116365,
+    "peak_bytes": 1888566772,
+    "resident_bytes": 1971200,
+    "temp_peak_minus_resident": 1886595572
+  },
+  "qjl": {
+    "text_preview": "\nThe role of the cache is to",
+    "elapsed_sec": 0.25625112501438707,
+    "decode_tok_per_sec": 31.219375132697834,
+    "peak_bytes": 1981079160,
+    "resident_bytes": 2217600,
+    "temp_peak_minus_resident": 1978861560
+  },
+  "turbo": {
+    "text_preview": "\nKV cache compression is a technique used",
+    "elapsed_sec": 0.19872133299941197,
+    "decode_tok_per_sec": 40.25737890971008,
+    "peak_bytes": 1950956836,
+    "resident_bytes": 2227456,
+    "temp_peak_minus_resident": 1948729380
+  }
+}

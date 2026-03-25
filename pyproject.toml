@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "turboquant-mlx"
+version = "0.1.0"
+description = "Math-first MLX implementations of QJL, PolarQuant, and TurboQuant KV cache compression."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "mlx>=0.22.0",
+  "mlx-lm>=0.22.0",
+  "numpy>=1.26",
+  "scipy>=1.12",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "mypy>=1.10",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
